@@ -1,0 +1,5 @@
+Copyright (c) 2026 John Justin C. Mesias. All rights reserved.
+
+You may use SolbMate through its official website for learning and teaching.
+No part of its code, design or problem content may be copied, modified,
+redistributed or republished without written permission from the owner.
